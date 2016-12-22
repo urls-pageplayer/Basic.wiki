@@ -1,3 +1,3 @@
 Welcome to the Basic wiki!
 
-Glossary
+[Glossary](https://github.com/urls-pageplayer/Basic/wiki/Glossary)
